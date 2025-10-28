@@ -1,0 +1,128 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indian Drug Pharma | Wholesale Medicines</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f7fa;
+      color: #222;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      text-align: center;
+      padding: 25px 10px;
+    }
+    nav {
+      background: #0056b3;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(to right, #007bff, #00c6ff);
+      color: white;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    .products {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      color: #007bff;
+    }
+    footer {
+      background: #0056b3;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Indian Drug Pharma</h1>
+    <p>Trusted Wholesale Medicine Supplier</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Indian Drug Pharma</h1>
+    <p>We supply genuine and affordable medicines in bulk across India.</p>
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <h3>Tablets & Capsules</h3>
+      <p>Wide range of branded and generic tablets available for bulk order.</p>
+      <button>Enquire Now</button>
+    </div>
+    <div class="card">
+      <h3>Syrups & Tonics</h3>
+      <p>High quality syrups for different therapeutic segments.</p>
+      <button>Enquire Now</button>
+    </div>
+    <div class="card">
+      <h3>Injections</h3>
+      <p>Wholesale supply of sterile injectable medicines from top brands.</p>
+      <button>Enquire Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>📍 Moradabad, Uttar Pradesh, India</p>
+    <p>📞 +91 9876543210 | ✉️ indiandrugpharma@gmail.com</p>
+    <p>© 2025 Indian Drug Pharma. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
